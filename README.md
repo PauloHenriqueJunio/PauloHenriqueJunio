@@ -79,20 +79,20 @@ console.table(me);
 <!--START_SECTION:waka-->
 
 ```javascript
-From: 27 November 2026 - To: 04 December 2026
+From: 28 November 2026 - To: 05 December 2026
 
-Total Time: 4 hrs 43 mins
+Total Time: 3 hrs 23 mins
 
-JavaScript   1 hr 51 mins          █████████▓░░░░░░░░░░░░░░░   38.88 %
-Docker       1 hr 19 mins          ███████░░░░░░░░░░░░░░░░░░   27.71 %
-Markdown     28 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.08 %
-Python       24 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 %
-CSS          20 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.07 %
-JSON         13 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.70 %
-Git Config   3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.36 %
-Other        3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.23 %
-Text         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 %
-HTML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 %
+JavaScript   1 hr 51 mins          █████████████▒░░░░░░░░░░░   53.78 %
+Markdown     28 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.98 %
+Python       24 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.68 %
+CSS          20 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.80 %
+JSON         13 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.47 %
+Git Config   3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
+Other        3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.71 %
+Text         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 %
+HTML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 %
+Bash         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
 ```
 
 <!--END_SECTION:waka-->
