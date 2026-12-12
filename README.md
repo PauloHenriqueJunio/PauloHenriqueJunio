@@ -79,7 +79,7 @@ console.table(me);
 <!--START_SECTION:waka-->
 
 ```javascript
-From: 04 December 2026 - To: 11 December 2026
+From: 05 December 2026 - To: 12 December 2026
 
 Total Time: 4 hrs 36 mins
 
