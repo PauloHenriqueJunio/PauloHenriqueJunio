@@ -79,16 +79,14 @@ console.table(me);
 <!--START_SECTION:waka-->
 
 ```javascript
-From: 09 December 2026 - To: 16 December 2026
+From: 10 December 2026 - To: 17 December 2026
 
-Total Time: 4 hrs 36 mins
+Total Time: 1 hr 43 mins
 
-Python       4 hrs 13 mins         ███████████████████████░░   91.66 %
-JavaScript   14 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.33 %
-Text         3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.30 %
-JSON         3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.09 %
-HTTP         1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
-PowerShell   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Python       1 hr 27 mins          █████████████████████▒░░░   85.38 %
+JavaScript   13 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.74 %
+HTTP         1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.67 %
+JSON         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
 ```
 
 <!--END_SECTION:waka-->
